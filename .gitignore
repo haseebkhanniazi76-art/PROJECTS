@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Files generated when the project scripts run
+evening_Stock.csv
+adopted_data.csv
+holiday_promos.xlsx
+severe_delays_log.csv
