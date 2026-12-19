@@ -20,7 +20,7 @@ A collection of hands-on Python projects built while learning, from the first to
 | Folder                                                   | Description                                                                              |
 | -------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
 | [OOP Fundamentals](oop-fundamentals/)                    | 2nd-semester practical covering encapsulation, inheritance, dunder methods and exceptions |
-| [Pandas Data Cleaning](pandas-data-cleaning/)            | Raw vs. cleaned e-commerce order data (100 → 34 rows) with a documented cleaning review  |
+| [Pandas Data Cleaning](pandas-data-cleaning/)            | `clean_data.py` turns 100 messy e-commerce orders into 83 clean, consistent rows         |
 
 ## Repository structure
 
@@ -33,6 +33,7 @@ projects/
 ├── 05-flight-delay-monitor/       # flight_delays.py + Arivals.csv
 ├── oop-fundamentals/              # oop_concepts.py
 ├── pandas-data-cleaning/
+│   ├── clean_data.py              # cleaning script
 │   └── data/
 │       ├── raw/                   # original messy data
 │       └── cleaned/               # output of the cleaning pass
@@ -59,11 +60,14 @@ cd 05-flight-delay-monitor
 python flight_delays.py
 ```
 
+To re-create the cleaned dataset from the raw file:
+
+```bash
+cd pandas-data-cleaning
+python clean_data.py
+```
+
 Scripts that write output (`evening_Stock.csv`, `adopted_data.csv`, `holiday_promos.xlsx`, `severe_delays_log.csv`) create those files locally; they are listed in `.gitignore`.
-
-## Project status
-
-These are learning projects and still evolving. Projects 01 – 05 have a few known issues (mostly column-name mismatches between the code and the CSV files) that stop them from running end-to-end yet; each project's README lists the exact fixes. The OOP practical and the data-cleaning exercise are documented with review notes and next steps.
 
 ## Tech stack
 

@@ -1,35 +1,84 @@
-Transaction_ID,Customer_Name,Customer_Age,Gender,City,Customer_Rating,Product_Category,Product_SubCategory,Quantity_Ordered,Unit_Price_PKR,Discount_Percent,Total_Amount_PKR,Payment_Method,Order_Date,Delivery_Status,Shipping_Cost_PKR,Is_VIP_Member,Customer_Feedback,Store_Branch,Return_Requested,
-1000,Sania Abbas,41,M,Peshawar,3.8,Sports,Shoes,8,4100,20,32800,COD,2023-08-20,Delivered,500,No,Good quality,Branch_B,No,Shoes
-1001,Noor Bibi,30,M,Multan,4.2,Books,Laptops,4,45000,20,180000,jazzcash,2023-12-12,Pending,150,No,Damaged packaging,Branch_C,No,Laptops
-1006,Ali Mehmood,18,F,Peshawar,1.2,Clothing,Shoes,7,2500,20%,17500,COD,2023-06-07,Cancelled,300,Yes,Satisfied,Branch_B,No,Shoes
-1009,ASAD KHAN,33,F,Karachi,1.8,Clothing,Shoes,7,2200,10%,15400,COD,2023-08-21,Delivered,300,Yes,Worst experience,Branch_A,Yes,Shoes
-1009,ASAD KHAN,33,F,Karachi,1.8,Clothing,Shoes,7,2200,10%,15400,COD,2023-08-21,Delivered,300,Yes,Worst experience,Branch_A,Yes,Shoes
-1013,Umer Ahmed,32,M,Faisalabad,2.8,Books,Fitness,3,8500,25%,25500,Credit Card,2023-06-13,Delivered,300,No,Good quality,Branch_A,No,Fitness
-1018,  kashif bilal  ,40,M,Rawalpindi,3.8,Clothing,Mobiles,1,5300,20,5300,COD,2023-03-05,Pending,300,Yes,Satisfied,Branch_A,No,Mobiles
-1020,Hamza Hayat,42,M,Peshawar,4.5,Beauty,Decor,4,3200,5,12800,jazzcash,2023-04-13,Pending,150,Yes,Valuable,Branch_A,No,Decor
-1021,Asad Bibi,39,M,Multan,3.1,Sports,Skincare,2,3200,20%,6400,Credit Card,2023-11-10,Delivered,0,No,Very slow shipping,Branch_C,No,Skincare
-1022,Zainab Mustafa,39,M,Peshawar,4.9,Electronics,Fitness,3,8500,5%,25500,jazzcash,2023-10-10,Delivered,500,No,Okayish,Branch_C,No,Fitness
-1026,  tariq bibi  ,60,M,Faisalabad,2.4,Beauty,Shirts,5,1800,20,9000,Credit Card,2023-09-11,Delivered,200,No,Satisfied,Branch_B,No,Shirts
-1027,Noor Khan,54,F,Rawalpindi,2.4,Sports,Skincare,5,1200,25%,6000,COD,2023-12-05,Delivered,150,Yes,Satisfied,Branch_B,No,Skincare
-1030,Umer Mirza,61,M,Karachi,3.1,Books,Decor,2,3200,15%,6400,bank transfer,2023-12-27,Pending,0,No,Satisfied,Branch_A,No,Decor
-1035, Ayesha Hayat ,23,M,Islamabad,2.3,Home & Kitchen,Fiction,8,2500,15%,20000,COD,2023-01-17,Delivered,300,No,Satisfied,Branch_B,No,Fiction
-1036, Umer Umar ,62,F,Lahore,1.4,Clothing,Fiction,1,18000,5,18000,Credit Card,2023-10-12,Shipped,150,No,Okayish,Branch_C,No,Fiction
-1037,KASHIF RAZA,49,M,Lahore,2.9,Electronics,Shirts,8,4100,25,32800,Credit Card,2023-02-24,Pending,200,Yes,Damaged packaging,Branch_A,No,Shirts
-1041,  hamza raza  ,57,M,Lahore,2.5,Electronics,Shirts,3,18000,10%,54000,jazzcash,2023-06-20,Pending,500,No,Damaged packaging,Branch_A,Yes,Shirts
-1043,  bilal mehmood  ,30,F,Quetta,4.5,Clothing,Laptops,9,8500,20%,76500,jazzcash,2023-12-23,Delivered,250,Yes,Valuable,Branch_B,No,Laptops
-1049,UMER ABBAS,45,F,Lahore,1.9,Books,Skincare,6,,20,,bank transfer,2023-08-15,Pending,300,No,Very slow shipping,Branch_C,Yes,Skincare
-1060,Umer Tariq,49,F,Multan,4.5,Sports,Fiction,6,45000,10,270000,easypaisa,2023-09-23,Delivered,500,Yes,Satisfied,Branch_A,No,Fiction
-1063,Mahira Abbas,62,F,Lahore,1.4,Home & Kitchen,Shirts,5,,10%,,COD,2023-01-12,Returned,300,Yes,Worst experience,Branch_B,Yes,Shirts
-1065,Sania Aslam,33,F,Peshawar,1.7,Clothing,Laptops,6,5300,5,31800,jazzcash,2023-09-01,Delivered,200,Yes,Satisfied,Branch_B,No,Laptops
-1068,Fahad Mustafa,39,M,Rawalpindi,1.4,Books,Fitness,6,18000,20,108000,easypaisa,2023-02-10,Returned,500,No,Excellent product!,Branch_B,No,Fitness
-1071,UMER FAROOQ,29,M,Rawalpindi,2.4,Books,Fiction,6,45000,10,270000,Credit Card,2023-10-25,Cancelled,200,No,Excellent product!,Branch_A,No,Fiction
-1072,Fahad Mustafa,43,F,Islamabad,2.9,Electronics,Laptops,8,4100,15%,32800,COD,2023-02-16,Shipped,0,No,Okayish,Branch_B,No,Laptops
-1075,FAWAD RIAZ,39,M,Lahore,2.9,Beauty,Fiction,5,9500,0%,47500,jazzcash,2023-12-27,Cancelled,250,No,Excellent product!,Branch_A,Yes,Fiction
-1080,FAHAD ABBAS,64,F,Karachi,3.3,Electronics,Fiction,6,15000,25,90000,Credit Card,2023-02-14,Cancelled,250,Yes,Excellent product!,Branch_B,Yes,Fiction
-1082,  ali mustafa  ,63,F,Karachi,2.3,Sports,Shirts,3,1800,10,5400,COD,2023-03-12,Delivered,250,No,Very slow shipping,Branch_A,Yes,Shirts
-1083,Mahira Hayat,22,M,Peshawar,4.6,Beauty,Fitness,5,2500,0%,12500,bank transfer,2023-10-04,Pending,200,No,Very slow shipping,Branch_C,No,Fitness
-1086, Ali Umar ,43,F,Peshawar,3.0,Sports,Skincare,5,4100,30,20500,COD,2023-07-12,Pending,0,No,Okayish,Branch_A,No,Skincare
-1093,  ali riaz  ,54,F,Peshawar,4.4,Home & Kitchen,Shoes,6,9500,30,57000,Credit Card,2023-06-09,Returned,500,No,Good quality,Branch_A,No,Shoes
-1096,Sara Ali,22,F,Karachi,1.2,Electronics,Laptops,8,5300,5,42400,jazzcash,2023-01-26,Pending,300,No,Excellent product!,Branch_C,Yes,Laptops
-1097,Saba Bibi,53,M,Peshawar,4.4,Books,Shirts,6,4100,5,24600,easypaisa,2023-04-18,Returned,0,Yes,Valuable,Branch_A,Yes,Shirts
-1097,Saba Bibi,53,M,Peshawar,4.4,Books,Shirts,6,4100,5,24600,easypaisa,2023-04-18,Returned,0,Yes,Valuable,Branch_A,Yes,Shirts
+Transaction_ID,Customer_Name,Customer_Age,Gender,City,Customer_Rating,Product_Category,Product_SubCategory,Quantity_Ordered,Unit_Price_PKR,Discount_Percent,Total_Amount_PKR,Payment_Method,Order_Date,Delivery_Status,Shipping_Cost_PKR,Is_VIP_Member,Customer_Feedback,Store_Branch,Return_Requested
+1000,Sania Abbas,41,Male,Peshawar,3.8,Sports,Shoes,8,4100,20,32800,COD,2023-08-20,Delivered,500,No,Good quality,Branch_B,No
+1001,Noor Bibi,30,Male,Multan,4.2,Books,Laptops,4,45000,20,180000,JazzCash,2023-12-12,Pending,150,No,Damaged packaging,Branch_C,No
+1002,Sania Khan,24,Male,Multan,2.8,Beauty,Decor,4,15000,20,60000,Credit Card,2023-12-24,Pending,200,No,No feedback,Branch_B,No
+1003,Noor Bilal,53,Male,Karachi,4.4,Books,Mobiles,5,2200,0,11000,COD,2023-09-03,Shipped,0,Yes,Worst experience,Branch_A,No
+1004,Usman Ahmed,62,Male,Lahore,4.1,Books,Fitness,6,2200,10,13200,JazzCash,2023-02-05,Pending,0,No,Valuable,Branch_A,Unknown
+1005,Bilal Ahmed,43,Male,Faisalabad,1.3,Home & Kitchen,Mobiles,5,2500,5,12500,Credit Card,,Delivered,150,Yes,Satisfied,Branch_B,Yes
+1006,Ali Mehmood,18,Female,Peshawar,1.2,Clothing,Shoes,7,2500,20,17500,COD,2023-06-07,Cancelled,300,Yes,Satisfied,Branch_B,No
+1008,Kashif Mustafa,63,Male,Lahore,3.0,Beauty,Mobiles,7,1200,15,8400,COD,2023-12-03,Pending,300,No,Satisfied,Branch_C,No
+1009,Asad Khan,33,Female,Karachi,1.8,Clothing,Shoes,7,2200,10,15400,COD,2023-08-21,Delivered,300,Yes,Worst experience,Branch_A,Yes
+1011,Sania Farooq,29,Male,Islamabad,2.4,Beauty,Skincare,7,15000,0,105000,COD,2023-07-10,Shipped,200,Yes,Very slow shipping,Branch_C,Yes
+1013,Umer Ahmed,32,Male,Faisalabad,2.8,Books,Fitness,3,8500,25,25500,Credit Card,2023-06-13,Delivered,300,No,Good quality,Branch_A,No
+1014,Asad Mirza,43,Female,Rawalpindi,3.3,Home & Kitchen,Decor,3,15000,20,45000,Bank Transfer,2023-06-15,Shipped,250,Yes,Satisfied,Branch_B,No
+1015,Zainab Umar,51,Male,Faisalabad,2.6,Sports,Fiction,4,2200,5,8800,Credit Card,2023-07-25,Pending,0,No,Worst experience,Branch_A,Unknown
+1016,Saba Bilal,19,Male,Faisalabad,3.8,Electronics,Mobiles,2,1200,30,2400,COD,2023-07-06,Cancelled,500,No,No feedback,Branch_B,No
+1017,Hamza Ahmed,49,Male,Multan,1.7,Clothing,Fitness,2,18000,0,36000,EasyPaisa,2023-09-25,Returned,300,Yes,Valuable,Branch_B,No
+1018,Kashif Bilal,40,Male,Rawalpindi,3.8,Clothing,Mobiles,1,5300,20,5300,COD,2023-03-05,Pending,300,Yes,Satisfied,Branch_A,No
+1019,Atif Mehmood,39,Female,Karachi,3.0,Sports,Fiction,5,4100,30,20500,COD,2023-08-01,Cancelled,150,No,Very slow shipping,Branch_C,Yes
+1020,Hamza Hayat,42,Male,Peshawar,4.5,Beauty,Decor,4,3200,5,12800,JazzCash,2023-04-13,Pending,150,Yes,Valuable,Branch_A,No
+1021,Asad Bibi,39,Male,Multan,3.1,Sports,Skincare,2,3200,20,6400,Credit Card,2023-11-10,Delivered,0,No,Very slow shipping,Branch_C,No
+1022,Zainab Mustafa,39,Male,Peshawar,4.9,Electronics,Fitness,3,8500,5,25500,JazzCash,2023-10-10,Delivered,500,No,Okayish,Branch_C,No
+1023,Asad Raza,43,Male,Faisalabad,3.4,Books,Shirts,7,2500,25,17500,Credit Card,2023-01-09,Shipped,300,No,Valuable,Branch_A,Yes
+1024,Asad Raza,23,Male,Rawalpindi,1.9,Books,Shirts,7,2200,0,15400,Credit Card,,Shipped,0,No,Satisfied,Branch_C,No
+1026,Tariq Bibi,60,Male,Faisalabad,2.4,Beauty,Shirts,5,1800,20,9000,Credit Card,2023-09-11,Delivered,200,No,Satisfied,Branch_B,No
+1027,Noor Khan,54,Female,Rawalpindi,2.4,Sports,Skincare,5,1200,25,6000,COD,2023-12-05,Delivered,150,Yes,Satisfied,Branch_B,No
+1029,Ayesha Ali,25,Female,Peshawar,3.2,Home & Kitchen,Skincare,9,18000,5,162000,COD,,Cancelled,200,No,Very slow shipping,Branch_B,No
+1030,Umer Mirza,61,Male,Karachi,3.1,Books,Decor,2,3200,15,6400,Bank Transfer,2023-12-27,Pending,0,No,Satisfied,Branch_A,No
+1031,Tariq Ahmed,61,Male,Quetta,3.0,Sports,Mobiles,5,15000,20,75000,JazzCash,2023-02-14,Shipped,300,No,Satisfied,Branch_A,Yes
+1032,Ayesha Riaz,22,Male,Rawalpindi,4.6,Electronics,Decor,3,2500,15,7500,Bank Transfer,2023-05-20,Pending,200,Yes,Satisfied,Branch_A,Unknown
+1033,Usman Khan,56,Male,Peshawar,1.5,Beauty,Decor,4,2500,15,10000,JazzCash,2023-01-23,Cancelled,500,No,No feedback,Branch_A,No
+1035,Ayesha Hayat,23,Male,Islamabad,2.3,Home & Kitchen,Fiction,8,2500,15,20000,COD,2023-01-17,Delivered,300,No,Satisfied,Branch_B,No
+1036,Umer Umar,62,Female,Lahore,1.4,Clothing,Fiction,1,18000,5,18000,Credit Card,2023-10-12,Shipped,150,No,Okayish,Branch_C,No
+1037,Kashif Raza,49,Male,Lahore,2.9,Electronics,Shirts,8,4100,25,32800,Credit Card,2023-02-24,Pending,200,Yes,Damaged packaging,Branch_A,No
+1038,Sania Qamar,43,Female,Rawalpindi,3.8,Electronics,Laptops,7,5300,10,37100,COD,2023-02-25,Delivered,500,Yes,Excellent product!,Branch_A,No
+1039,Hamza Malik,64,Female,Multan,3.0,Books,Mobiles,1,15000,0,15000,Bank Transfer,2023-07-09,Delivered,200,No,Good quality,Branch_A,Yes
+1041,Hamza Raza,57,Male,Lahore,2.5,Electronics,Shirts,3,18000,10,54000,JazzCash,2023-06-20,Pending,500,No,Damaged packaging,Branch_A,Yes
+1042,Mahira Ahmed,33,Female,Karachi,1.0,Electronics,Fitness,1,4100,20,4100,COD,,Returned,200,Yes,Good quality,Branch_A,No
+1043,Bilal Mehmood,30,Female,Quetta,4.5,Clothing,Laptops,9,8500,20,76500,JazzCash,2023-12-23,Delivered,250,Yes,Valuable,Branch_B,No
+1044,Noor Mirza,59,Male,Quetta,3.0,Home & Kitchen,Laptops,8,2500,25,20000,COD,2023-05-01,Cancelled,150,Yes,Satisfied,Branch_B,No
+1045,Ali Abbas,47,Female,Quetta,3.4,Books,Skincare,2,1800,10,3600,Credit Card,,Returned,150,Yes,Damaged packaging,Branch_B,Yes
+1046,Usman Mirza,36,Female,Faisalabad,4.9,Home & Kitchen,Shoes,9,2500,30,22500,COD,,Pending,150,Yes,Okayish,Branch_B,Yes
+1047,Umer Malik,43,Female,Karachi,3.1,Beauty,Mobiles,7,1800,25,12600,Credit Card,2023-10-11,Delivered,250,Yes,Valuable,Branch_A,No
+1048,Kashif Mehmood,36,Female,Faisalabad,4.7,Sports,Laptops,9,2200,15,19800,Credit Card,2023-02-18,Pending,250,No,No feedback,Branch_A,Yes
+1050,Saba Abbas,43,Male,Islamabad,4.0,Beauty,Skincare,6,15000,30,90000,COD,,Shipped,0,Yes,Worst experience,Branch_B,No
+1051,Sania Ahmed,54,Female,Lahore,3.1,Electronics,Shirts,4,45000,20,180000,JazzCash,2023-04-01,Delivered,200,No,Damaged packaging,Branch_B,No
+1052,Ayesha Qamar,43,Female,Multan,3.9,Sports,Fitness,2,1200,5,2400,COD,2023-05-16,Returned,300,No,Very slow shipping,Branch_B,No
+1053,Saba Ahmed,40,Male,Faisalabad,1.2,Electronics,Shoes,7,3200,15,22400,COD,,Shipped,200,Yes,Damaged packaging,Branch_A,No
+1054,Ayesha Khan,26,Male,Multan,1.6,Books,Mobiles,5,4100,10,20500,JazzCash,,Delivered,0,No,Okayish,Branch_B,Yes
+1057,Saba Tariq,18,Female,Rawalpindi,4.4,Sports,Fitness,5,45000,30,225000,Bank Transfer,2023-11-04,Delivered,250,No,Okayish,Branch_A,Unknown
+1058,Fawad Ahmed,64,Female,Karachi,3.0,Beauty,Fitness,4,1200,10,4800,EasyPaisa,,Delivered,0,Yes,Good quality,Branch_B,Unknown
+1059,Noor Mustafa,51,Male,Karachi,1.1,Beauty,Shirts,9,4100,10,36900,Credit Card,,Cancelled,300,Yes,Excellent product!,Branch_A,Yes
+1060,Umer Tariq,49,Female,Multan,4.5,Sports,Fiction,6,45000,10,270000,EasyPaisa,2023-09-23,Delivered,500,Yes,Satisfied,Branch_A,No
+1061,Usman Abbas,43,Male,Lahore,2.4,Sports,Laptops,2,3200,5,6400,COD,2023-11-01,Delivered,300,Yes,Damaged packaging,Branch_C,No
+1062,Hamza Khan,57,Female,Karachi,2.6,Beauty,Laptops,1,1200,30,1200,COD,2023-06-07,Pending,200,Yes,No feedback,Branch_A,No
+1064,Fawad Farooq,18,Male,Karachi,3.9,Home & Kitchen,Skincare,9,9500,0,85500,Credit Card,2023-05-19,Shipped,150,Yes,Very slow shipping,Branch_A,Unknown
+1065,Sania Aslam,33,Female,Peshawar,1.7,Clothing,Laptops,6,5300,5,31800,JazzCash,2023-09-01,Delivered,200,Yes,Satisfied,Branch_B,No
+1066,Noor Aslam,56,Female,Lahore,3.3,Sports,Shoes,7,3200,0,22400,Bank Transfer,2023-01-03,Returned,0,No,Very slow shipping,Branch_A,Yes
+1067,Kashif Riaz,22,Female,Karachi,3.0,Books,Mobiles,5,2200,25,11000,EasyPaisa,2023-10-11,Pending,200,No,Satisfied,Branch_A,Yes
+1068,Fahad Mustafa,39,Male,Rawalpindi,1.4,Books,Fitness,6,18000,20,108000,EasyPaisa,2023-02-10,Returned,500,No,Excellent product!,Branch_B,No
+1069,Saba Ahmed,46,Female,Quetta,3.1,Clothing,Fitness,5,4100,30,20500,Credit Card,,Shipped,250,Yes,Excellent product!,Branch_A,Yes
+1071,Umer Farooq,29,Male,Rawalpindi,2.4,Books,Fiction,6,45000,10,270000,Credit Card,2023-10-25,Cancelled,200,No,Excellent product!,Branch_A,No
+1072,Fahad Mustafa,43,Female,Islamabad,2.9,Electronics,Laptops,8,4100,15,32800,COD,2023-02-16,Shipped,0,No,Okayish,Branch_B,No
+1073,Ali Abbas,43,Female,Multan,2.4,Beauty,Fitness,2,8500,15,17000,Bank Transfer,2023-12-04,Delivered,0,No,Excellent product!,Branch_C,Yes
+1074,Zainab Bilal,54,Male,Karachi,3.6,Beauty,Decor,9,1800,15,16200,COD,2023-07-06,Pending,200,Yes,Excellent product!,Branch_B,No
+1075,Fawad Riaz,39,Male,Lahore,2.9,Beauty,Fiction,5,9500,0,47500,JazzCash,2023-12-27,Cancelled,250,No,Excellent product!,Branch_A,Yes
+1076,Usman Aslam,46,Male,Lahore,3.3,Sports,Mobiles,7,1200,30,8400,COD,2023-05-23,Delivered,300,No,Very slow shipping,Branch_A,Unknown
+1077,Atif Ahmed,31,Female,Islamabad,3.9,Clothing,Mobiles,1,4100,15,4100,COD,2023-05-15,Returned,0,Yes,No feedback,Branch_A,No
+1079,Hamza Khan,22,Male,Lahore,3.0,Home & Kitchen,Shirts,2,18000,0,36000,EasyPaisa,2023-05-13,Pending,500,Yes,Satisfied,Branch_B,Yes
+1080,Fahad Abbas,64,Female,Karachi,3.3,Electronics,Fiction,6,15000,25,90000,Credit Card,2023-02-14,Cancelled,250,Yes,Excellent product!,Branch_B,Yes
+1081,Zainab Mirza,43,Female,Quetta,2.5,Electronics,Fitness,1,1200,20,1200,COD,2023-05-20,Delivered,200,Yes,Very slow shipping,Branch_B,Yes
+1082,Ali Mustafa,63,Female,Karachi,2.3,Sports,Shirts,3,1800,10,5400,COD,2023-03-12,Delivered,250,No,Very slow shipping,Branch_A,Yes
+1083,Mahira Hayat,22,Male,Peshawar,4.6,Beauty,Fitness,5,2500,0,12500,Bank Transfer,2023-10-04,Pending,200,No,Very slow shipping,Branch_C,No
+1086,Ali Umar,43,Female,Peshawar,3.0,Sports,Skincare,5,4100,30,20500,COD,2023-07-12,Pending,0,No,Okayish,Branch_A,No
+1087,Ayesha Mustafa,43,Male,Lahore,2.3,Sports,Mobiles,8,9500,10,76000,EasyPaisa,2023-07-24,Delivered,300,No,Satisfied,Branch_B,Unknown
+1088,Usman Qamar,43,Female,Rawalpindi,4.7,Beauty,Fitness,4,3200,0,12800,EasyPaisa,,Delivered,200,No,Damaged packaging,Branch_B,Unknown
+1089,Tariq Hayat,56,Female,Rawalpindi,1.0,Clothing,Decor,1,9500,0,9500,JazzCash,,Cancelled,200,Yes,Good quality,Branch_B,Yes
+1090,Usman Farooq,53,Female,Peshawar,3.0,Beauty,Shirts,7,2200,25,15400,Credit Card,2023-01-12,Pending,150,No,Valuable,Branch_B,No
+1091,Saba Hayat,50,Female,Islamabad,2.5,Home & Kitchen,Shirts,8,9500,0,76000,Credit Card,,Pending,200,Yes,No feedback,Branch_B,Yes
+1093,Ali Riaz,54,Female,Peshawar,4.4,Home & Kitchen,Shoes,6,9500,30,57000,Credit Card,2023-06-09,Returned,500,No,Good quality,Branch_A,No
+1094,Kashif Riaz,43,Female,Karachi,1.4,Home & Kitchen,Fitness,2,9500,25,19000,Bank Transfer,2023-10-24,Delivered,0,Yes,Worst experience,Branch_C,No
+1095,Atif Umar,27,Female,Islamabad,4.2,Home & Kitchen,Fiction,7,2200,0,15400,Credit Card,2023-10-08,Returned,150,No,Okayish,Branch_B,Unknown
+1096,Sara Ali,22,Female,Karachi,1.2,Electronics,Laptops,8,5300,5,42400,JazzCash,2023-01-26,Pending,300,No,Excellent product!,Branch_C,Yes
+1097,Saba Bibi,53,Male,Peshawar,4.4,Books,Shirts,6,4100,5,24600,EasyPaisa,2023-04-18,Returned,0,Yes,Valuable,Branch_A,Yes
+1099,Kashif Riaz,43,Female,Rawalpindi,1.1,Home & Kitchen,Fiction,5,3200,0,16000,COD,2023-02-19,Shipped,0,Yes,Damaged packaging,Branch_C,No

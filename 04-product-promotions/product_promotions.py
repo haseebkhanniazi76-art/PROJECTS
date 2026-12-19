@@ -1,7 +1,11 @@
 import pandas as pd
-df=pd.read_csv("products.csv")
+
+df = pd.read_csv("products.csv")
+df = df.rename(columns={"product-id": "product_id"})
+
+
 class Product:
-    def __init__(self,product_id,category,price):
+    def __init__(self, product_id, category, price):
         self.prod_id = product_id
         self.category = category
         self.price = float(price)
@@ -12,19 +16,18 @@ class Product:
         return self.price
 
 
-electronics_df = df[df["Category"] == "Electronics"].copy()
+electronics_df = df[df["category"] == "electronics"].copy()
 
 discounted_price = []
 
 for i, r in electronics_df.iterrows():
-    item = Product(r["price"], r["prod_id"], r["category"])
+    item = Product(r["product_id"], r["category"], r["price"])
 
-    new_price=item.apply_discount(20)
+    new_price = item.apply_discount(20)
 
     discounted_price.append(new_price)
 
-electronics_df["Price"] = discounted_price
+electronics_df["discounted_price"] = discounted_price
 electronics_df["Promo_Active"] = "Yes"
-electronics_df.to_excel("holiday_promos.xlsx")
+electronics_df.to_excel("holiday_promos.xlsx", index=False)
 print(electronics_df)
-

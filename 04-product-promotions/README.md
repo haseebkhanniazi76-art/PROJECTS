@@ -25,19 +25,19 @@ Applies a holiday discount to a product catalogue and exports the promotional pr
 
 ## How it works
 
-1. Load the product list.
+1. Load the product list and rename `product-id` to `product_id`.
 2. Keep only electronics products.
 3. Create a `Product` object per row and call `apply_discount(20)`.
-4. Store the new prices, add `Promo_Active = "Yes"`.
+4. Store the new prices in `discounted_price` and add `Promo_Active = "Yes"`.
 5. Export to `holiday_promos.xlsx` and print the table.
 
-## Expected behaviour
+## Sample output
 
-| Product ID | Original | After 20 % off |
-| ---------- | -------- | -------------- |
-| 101        | 1200     | 960            |
-| 103        | 300      | 240            |
-| 105        | 850      | 680            |
+| product_id | category    | price | discounted_price | Promo_Active |
+| ---------- | ----------- | ----- | ---------------- | ------------ |
+| 101        | electronics | 1200  | 960.0            | Yes          |
+| 103        | electronics | 300   | 240.0            | Yes          |
+| 105        | electronics | 850   | 680.0            | Yes          |
 
 ## Run
 
@@ -46,14 +46,6 @@ pip install pandas openpyxl
 cd 04-product-promotions
 python product_promotions.py
 ```
-
-## Known issues / next steps
-
-This is a work-in-progress learning project and does not run end-to-end yet:
-
-- The code uses `df["Category"]`, `r["prod_id"]` and the value `"Electronics"`, but the CSV has `category`, `product-id` and lowercase `electronics` → `KeyError`.
-- `Product(r["price"], r["prod_id"], r["category"])` passes the arguments in the wrong order; the constructor expects `(product_id, category, price)`.
-- Discounted prices are written to a new `Price` column instead of updating the existing `price` column, which would leave two price columns in the export.
 
 ## Folder contents
 
