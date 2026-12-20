@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# raw data must never be committed
+uploads/
+data/
+tests/data/
+*.csv
+*.xlsx
+*.xls
+!tests/fixtures_keep/*.csv
+
+# runtime
+*.sqlite
+*.sqlite-journal
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+.DS_Store

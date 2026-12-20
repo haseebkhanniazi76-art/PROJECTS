@@ -21,6 +21,7 @@ A collection of hands-on Python projects built while learning, from the first to
 | -------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
 | [OOP Fundamentals](oop-fundamentals/)                    | 2nd-semester practical covering encapsulation, inheritance, dunder methods and exceptions |
 | [Pandas Data Cleaning](pandas-data-cleaning/)            | `clean_data.py` turns 100 messy e-commerce orders into 83 clean, consistent rows         |
+| [Silent-Failure Bot](silent-failure-bot/)                | Deploy config for a bot that audits uploaded e-commerce exports and queues a report for approval (Docker, n8n, FastAPI, Postgres, Caddy) |
 
 ## Repository structure
 

@@ -1,0 +1,26 @@
+{$N8N_HOST} {
+	encode gzip
+
+	# Only webhook endpoints are public. The n8n editor/API and FastAPI are NOT exposed.
+	@webhooks path /webhook/*
+	handle @webhooks {
+		request_body {
+			max_size 12MB   # upload cap (10 MB file + multipart overhead)
+		}
+		reverse_proxy n8n:5678 {
+			transport http {
+				response_header_timeout 120s
+			}
+		}
+	}
+
+	handle {
+		respond "Not found" 404
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		-Server
+	}
+}

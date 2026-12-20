@@ -1,0 +1,99 @@
+# One VPS, one command: Postgres + FastAPI audit service + self-hosted n8n + Caddy (auto-HTTPS).
+# Public surface: ONLY https://$N8N_HOST/webhook/* (Caddyfile). FastAPI and the n8n editor are
+# bound to 127.0.0.1 and reached through an SSH tunnel.
+name: silent-failure-bot
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?set in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set in .env}
+      POSTGRES_DB: n8n
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./n8n/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d n8n"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      IDEMPOTENCY_DB_PATH: /data/idempotency.sqlite
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - backend_data:/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777   # multipart spool lives in RAM and vanishes on restart
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+
+  n8n:
+    image: n8nio/n8n:${N8N_VERSION:-latest}   # pin a tested tag before go-live
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:5678:5678"
+    environment:
+      N8N_HOST: ${N8N_HOST:?set in .env}
+      N8N_PROTOCOL: https
+      WEBHOOK_URL: https://${N8N_HOST}/
+      N8N_PROXY_HOPS: "1"
+      N8N_ENCRYPTION_KEY: ${N8N_ENCRYPTION_KEY:?set in .env}
+      DB_TYPE: postgresdb
+      DB_POSTGRESDB_HOST: postgres
+      DB_POSTGRESDB_DATABASE: n8n
+      DB_POSTGRESDB_USER: ${POSTGRES_USER}
+      DB_POSTGRESDB_PASSWORD: ${POSTGRES_PASSWORD}
+      GENERIC_TIMEZONE: UTC
+      # Code nodes use crypto (hashing/HMAC) and read $env for non-credential config.
+      NODE_FUNCTION_ALLOW_BUILTIN: crypto
+      N8N_BLOCK_ENV_ACCESS_IN_NODE: "false"
+      # Auto-purge: raw uploads only ever exist inside execution data. Success runs are not saved;
+      # failed runs are kept for debugging and pruned after 24 h.
+      EXECUTIONS_DATA_PRUNE: "true"
+      EXECUTIONS_DATA_MAX_AGE: "24"
+      EXECUTIONS_DATA_SAVE_ON_SUCCESS: none
+      EXECUTIONS_DATA_SAVE_ON_ERROR: all
+      N8N_PAYLOAD_SIZE_MAX: "16"
+      # Values used by $env in the workflow:
+      FASTAPI_URL: http://backend:8000
+      APPROVAL_WEBHOOK_URL: ${APPROVAL_WEBHOOK_URL:?set in .env}
+      UNSUBSCRIBE_HMAC_SECRET: ${UNSUBSCRIBE_HMAC_SECRET:?set in .env}
+      MAIL_FROM: ${MAIL_FROM:?set in .env}
+      SENDER_POSTAL_ADDRESS: ${SENDER_POSTAL_ADDRESS:?set in .env}
+      CRM_WEBHOOK_URL: ${CRM_WEBHOOK_URL:-}
+    volumes:
+      - n8n_data:/home/node/.n8n
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [n8n]
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      N8N_HOST: ${N8N_HOST}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  pgdata:
+  backend_data:
+  n8n_data:
+  caddy_data:
+  caddy_config:
